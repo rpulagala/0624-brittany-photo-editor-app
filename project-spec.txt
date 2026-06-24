@@ -1,0 +1,383 @@
+# Claude Code Project Specification
+
+## Project Name
+
+Hair Restoration & Wig Business Management Platform
+
+## Objective
+
+Build a secure web application that helps hair restoration clinics, wig studios, and hair replacement specialists manage customer consultations, photo tracking, appointments, customer communications, and business operations.
+
+The platform does NOT automatically edit photos.
+
+Professional photo editing and hair simulations are performed manually by the stylist and uploaded into the system.
+
+The platform manages the entire customer lifecycle.
+
+---
+
+# User Roles
+
+## 1. Administrator
+
+Can:
+
+* Manage all customers
+* Manage staff
+* View reports
+* Configure reminders
+* Configure messaging templates
+* View all photos
+* Export reports
+
+## 2. Hair Stylist
+
+Can:
+
+* View assigned customers
+* Upload simulations
+* Upload after photos
+* Add consultation notes
+* Schedule appointments
+* Send messages
+
+## 3. Front Desk Staff
+
+Can:
+
+* Create customers
+* Schedule appointments
+* Upload customer documents
+* Manage reminders
+* View customer records
+
+## 4. Customer
+
+Can:
+
+* Upload photos
+* View appointments
+* Receive messages
+* Update profile information
+* View progress timeline
+
+---
+
+# Core Modules
+
+## Module 1: CRM
+
+Customer Profile contains:
+
+* Customer ID
+* Name
+* Phone
+* Email
+* Address
+* Date of Birth
+* Referral Source
+* Consultation Date
+* Hair Loss Stage
+* Treatment Interest
+* Notes
+
+Customer Status:
+
+* Lead
+* Consultation Scheduled
+* Active Customer
+* Maintenance Customer
+* Inactive Customer
+
+---
+
+## Module 2: Photo Management
+
+### Before Photos
+
+Store:
+
+* Front
+* Left
+* Right
+* Top
+* Crown
+* Hairline Close-up
+
+Metadata:
+
+* Upload Date
+* Uploaded By
+* Notes
+
+### Simulation Photos
+
+Upload:
+
+* Conservative Version
+* Moderate Version
+* Premium Version
+
+### Actual Results
+
+Upload:
+
+* Month 1
+* Month 3
+* Month 6
+* Month 12
+
+Store unlimited follow-up photos.
+
+---
+
+## Module 3: Appointment Management
+
+Appointment Types:
+
+* Consultation
+* Wig Fitting
+* Follow-Up
+* Maintenance Visit
+* Hair Restoration Session
+
+Status:
+
+* Scheduled
+* Confirmed
+* Completed
+* Cancelled
+* No Show
+
+Calendar Views:
+
+* Daily
+* Weekly
+* Monthly
+
+---
+
+## Module 4: Automated Communication
+
+### SMS
+
+Examples:
+
+* Appointment reminder
+* Follow-up reminder
+* Maintenance reminder
+
+### Email
+
+Examples:
+
+* Consultation confirmation
+* Appointment details
+* Progress check-in
+* Review request
+
+### WhatsApp
+
+Optional integration.
+
+---
+
+## Module 5: Progress Tracking
+
+Generate:
+
+### Progress Timeline
+
+Show:
+
+* Before Photos
+* Simulations
+* Actual Results
+* Treatment Dates
+
+### Progress Report
+
+Include:
+
+* Customer Information
+* Timeline
+* Photos
+* Notes
+* Recommendations
+
+Export to PDF.
+
+---
+
+## Module 6: Business Intelligence Dashboard
+
+### Revenue Metrics
+
+* Revenue by Month
+* Revenue by Service
+* Revenue by Stylist
+
+### Customer Metrics
+
+* New Leads
+* Conversions
+* Active Customers
+* Returning Customers
+
+### Appointment Metrics
+
+* Appointments Scheduled
+* Appointments Completed
+* No Show Rate
+
+### Retention Metrics
+
+* Maintenance Compliance
+* Repeat Visits
+* Customer Lifetime Value
+
+---
+
+## AI Assistant Features
+
+AI can:
+
+### Consultation Summary
+
+Summarize:
+
+* Customer concerns
+* Hair loss observations
+* Recommended services
+
+### Follow-Up Recommendations
+
+Suggest:
+
+* Next appointment
+* Maintenance schedule
+* Customer outreach
+
+### Message Generation
+
+Generate:
+
+* SMS messages
+* Emails
+* Appointment reminders
+
+### Customer Risk Detection
+
+Identify:
+
+* Customers overdue for appointments
+* Customers not responding
+* Customers likely to drop off
+
+---
+
+## Security Requirements
+
+### Authentication
+
+* Email login
+* Password reset
+* Multi-factor authentication
+
+### Authorization
+
+Role-based access control.
+
+### Data Security
+
+* Encrypt customer data
+* Encrypt uploaded photos
+* Secure cloud storage
+
+### Audit Trail
+
+Track:
+
+* Photo uploads
+* Customer updates
+* Appointment changes
+* Message history
+
+---
+
+## Privacy Requirements
+
+The platform MUST:
+
+* Never automatically post to social media.
+* Never publish customer photos.
+* Never share customer information externally.
+* Require explicit administrator approval for exports.
+* Maintain complete customer privacy.
+
+---
+
+## Technology Stack
+
+Frontend:
+
+* Next.js
+* TypeScript
+* Tailwind CSS
+
+Backend:
+
+* Python FastAPI
+
+Database:
+
+* PostgreSQL
+
+Storage:
+
+* AWS S3 or Cloudflare R2
+
+Authentication:
+
+* Clerk or Auth0
+
+Messaging:
+
+* Twilio (SMS)
+* SendGrid (Email)
+
+Deployment:
+
+* Vercel (Frontend)
+* Railway or Render (Backend)
+
+---
+
+## MVP Deliverables
+
+Phase 1:
+
+1. CRM
+2. Customer Portal
+3. Photo Upload
+4. Appointment Management
+5. SMS Reminders
+6. Email Reminders
+7. Dashboard
+
+Phase 2:
+
+1. AI Assistant
+2. Progress Reports
+3. PDF Exports
+4. Customer Risk Detection
+5. Business Analytics
+
+Phase 3:
+
+1. Mobile App
+2. WhatsApp Integration
+3. Advanced Reporting
+4. Multi-Location Support
+
+Build the application using clean architecture, REST APIs, responsive design, PostgreSQL migrations, secure authentication, and production-ready coding standards.

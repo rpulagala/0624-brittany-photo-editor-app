@@ -1,0 +1,10 @@
+# Local Claude Code settings (machine-specific, not shared)
+.claude/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
